@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Montserrat, Raleway } from "next/font/google";
-
+import { Header } from "@/components/layout";
 import "./globals.css";
 
 const basicFont = Montserrat({
@@ -26,9 +26,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ru" className={`${timerFont.variable} ${basicFont.variable} `}>
-      <body className="font-basic bg-bg-primary">
-        <div className="bg-bg-primary rounded-main  min-h-full">{children}</div>
+    <html lang="ru" className={`${timerFont.variable} ${basicFont.variable}`}>
+      <body className="font-basic">
+        <div className="bg-bg-primary sm:rounded-main min-h-screen">
+          <Header />
+          <div>{children}</div>
+        </div>
       </body>
     </html>
   );
