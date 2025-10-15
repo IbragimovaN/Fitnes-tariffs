@@ -23,8 +23,6 @@
   --border-radius-card: 40px;
   --color-border: #484d4e;
   --color-border-secondary: #484d4e;
-
-
 }
 
 @theme inline {
@@ -47,13 +45,11 @@
   --color-text-primary: var(--color-text-primary);
   --color-text-secondary: var(--color-text-secondary);
   --color-text-accent: var(--color-text-accent);
-  --color-text-btn: var(--color-text-btn)
+  --color-text-btn: var(--color-text-btn);
 
   /* Бордер */
   --radius-main: var(--border-radius-main);
   --radius-card: var(--border-radius-card);
   --color-border: var(--color-border);
   --color-border-secondary: var(--color-border-secondary);
-
-  
 }
