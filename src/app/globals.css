@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* ===== ЦВЕТА ФОНА ===== */
+  --color-bg-primary: #232829;
+  --color-bg-secondary: #313637;
+  --color-bg-accent-primary: #1d5b43;
+  --color-bg-accent-secondary: #fd5656;
+
+  /* ===== АКЦЕНТНЫЕ ЦВЕТА ===== */
+  --color-accent-primary: #fdb056; /* оранжевый */
+  --color-accent-secondary: #81fe95; /* зеленый */
+  --color-accent-warning: #ff4e4e; /* желтый */
+
+  /* ===== ЦВЕТА ТЕКСТА ===== */
+  --color-text-primary: #fff;
+  --color-text-secondary: #919191;
+  --color-text-accent: #ffbb00;
+  --color-text-btn: #191e1f;
+
+  /* ===== БОРДЕР ===== */
+  --border-radius-main: 60px;
+  --border-radius-card: 40px;
+  --color-border: #484d4e;
+  --color-border-secondary: #484d4e;
+
+
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Шрифты */
+  --font-timer: var(--font-raleway);
+  --font-basic: var(--font-montserrat);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+  /* Цвета фона */
+  --color-bg-primary: var(--color-bg-primary);
+  --color-bg-secondary: var(--color-bg-secondary);
+  --color-bg-accent-primary: var(--color-bg-accent-primary);
+  --color-bg-accent-secondary: var(--color-bg-accent-secondary);
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Акцентные цвета */
+  --color-accent-primary: var(--color-accent-primary);
+  --color-accent-secondary: var(--color-accent-secondary);
+  --color-accent-warning: var(--color-accent-warning);
+
+  /* Цвета текста */
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-accent: var(--color-text-accent);
+  --color-text-btn: var(--color-text-btn)
+
+  /* Бордер */
+  --radius-main: var(--border-radius-main);
+  --radius-card: var(--border-radius-card);
+  --color-border: var(--color-border);
+  --color-border-secondary: var(--color-border-secondary);
+
+  
 }
