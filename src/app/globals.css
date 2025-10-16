@@ -25,6 +25,12 @@
   --color-border-secondary: #484d4e;
 }
 
+@media (max-width: 767px) {
+  :root {
+    --border-radius-card: 20px;
+  }
+}
+
 @theme inline {
   /* Шрифты */
   --font-timer: var(--font-raleway);
