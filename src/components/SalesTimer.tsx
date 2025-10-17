@@ -16,17 +16,26 @@ export const SalesTimer = () => {
     const intervalId = setInterval(() => {
       setCount((prev) => {
         if (prev <= 1) {
-          clearInterval(intervalId);
-          setIsActiveSales(false);
           return 0;
         }
-        if (prev === TIMER_DATA.WARNING_TIME) setIsWarning(true);
         return prev - 1;
       });
     }, 1000);
 
     return () => clearInterval(intervalId);
-  }, [setIsActiveSales]);
+  }, []);
+
+  useEffect(() => {
+    if (count === 0) {
+      setIsActiveSales(false);
+    }
+  }, [count, setIsActiveSales]);
+
+  useEffect(() => {
+    if (count === TIMER_DATA.WARNING_TIME) {
+      setIsWarning(true);
+    }
+  }, [count]);
 
   return <Timer minutes={minutes} seconds={seconds} isWarning={isWarning} />;
 };
