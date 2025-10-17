@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Montserrat, Raleway } from "next/font/google";
 import { Header } from "@/components/layout";
 import "./globals.css";
+import { Footer } from "@/components/layout/Footer";
 
 const basicFont = Montserrat({
   subsets: ["cyrillic"],
@@ -31,8 +32,8 @@ export default function RootLayout({
         <div className="bg-bg-primary sm:rounded-main min-h-screen">
           <Header />
           <div className="px-4 py-5 lg:py-[50px] sm:px-0 border-2 border-amber-300 w-[var(--container-width)] m-auto">
-            {" "}
             {children}
+            <Footer />
           </div>
         </div>
       </body>
