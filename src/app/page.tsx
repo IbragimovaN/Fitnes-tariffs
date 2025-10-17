@@ -7,7 +7,6 @@ import { PurchaseSection } from "@/components/PurchaseSection";
 export default function Home() {
   return (
     <>
-      {" "}
       <h2 className="font-bold text-[22px] min-[375px]:text-2xl md:text-3xl xl:text-[40px] leading-[110%] tracking-[0.01em] text-white text-start sm:text-center lg-text-start ">
         Выбери подходящий для себя
         <span className="text-accent-primary"> тариф</span>
