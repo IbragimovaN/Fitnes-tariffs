@@ -2,6 +2,7 @@ import { TarifsCardsContainer } from "@/components/TarifsCardsContainer";
 import Image from "next/image";
 import manImage from "../assets/images/man.png";
 import { ExclamationMarkIcon } from "@/components/icons";
+import { PurchaseSection } from "@/components/PurchaseSection";
 
 export default function Home() {
   return (
@@ -11,8 +12,8 @@ export default function Home() {
         Выбери подходящий для себя
         <span className="text-accent-primary"> тариф</span>
       </h2>
-      <div className="md:grid md:grid-cols-3 mt-6">
-        <div className="w-full flex justify-center row-span-3">
+      <div className="md:grid md:grid-cols-3 xl:grid-cols-[1fr_374px_374px] mt-6">
+        <div className="w-full flex justify-center self-center row-span-3">
           <Image
             src={manImage}
             alt="Man"
@@ -21,7 +22,7 @@ export default function Home() {
           />
         </div>
         <TarifsCardsContainer />
-        <div className="rounded-[14px] min-[375px]:rounded-[20px] mt-[10px] min-[375px]:mt-3 md:mt-4 lg:mt-5 p-[14px_30px_14px_12px] min-[375px]:p-[14px_36px_14px_12px] w-full xl:h-[78px] bg-bg-secondary font-normal text-xs md:text-base leading-[130%] text-text-primary flex gap-2 items-start md:col-start-2 col-span-2">
+        <div className="rounded-[14px] min-[375px]:rounded-[20px] mt-[10px] min-[375px]:mt-3 md:mt-4 lg:mt-5 p-[14px_30px_14px_12px] min-[375px]:p-[14px_36px_14px_12px] w-full xl:h-[78px] bg-bg-secondary font-normal text-xs md:text-base leading-[130%] text-text-primary flex gap-2 items-start md:col-start-2 col-span-2 xl:w-[499px]">
           <span className="w-[22.15px] h-6 flex justify-center items-center">
             {" "}
             <ExclamationMarkIcon currentColor="var(--color-accent-primary)" />
@@ -31,6 +32,7 @@ export default function Home() {
             результат, чем за 1 месяц
           </span>
         </div>
+        <PurchaseSection />
       </div>
     </>
   );
