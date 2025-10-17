@@ -36,8 +36,8 @@ export const Card = ({ tariffData, className, id }: IProprs) => {
     >
       <div
         className={`${
-          is_best ? "md:row-start-1" : " md:self-start lg:self-end"
-        } font-medium text-base min-[375px]:text-lg sm:text-xl lg:text-2xl xl:text-[26px] leading-[120%] text-text-primary justify-self-start self-start md:justify-self-center`}
+          is_best ? "md:row-start-1" : " md:self-start"
+        } font-medium text-base min-[375px]:text-lg sm:text-xl lg:text-2xl xl:text-[26px] leading-[120%] text-text-primary justify-self-start self-start md:justify-self-center lg:self-end`}
       >
         {period}
       </div>
@@ -58,18 +58,18 @@ export const Card = ({ tariffData, className, id }: IProprs) => {
       <div
         className={`${
           is_best
-            ? "md:row-start-2 md:col-start-2 lg:self-center"
+            ? "md:row-start-1 md:row-span-3 md:col-start-2 lg:self-center"
             : "md:self-start"
-        } hidden lg:block row-start-3 col-start-1 font-normal text-sm lg:text-base leading-[130%] text-text-primary self-center md:mt-[10px]`}
+        } hidden lg:block row-start-3 col-start-1 font-normal text-sm lg:text-base leading-[130%] text-text-primary self-center`}
       >
         {text}
       </div>
       <div
         className={`${
           is_best
-            ? "md:row-start-2 md:col-start-2 lg:self-end"
+            ? "md:row-start-1 md:row-span-3 md:col-start-2 lg:self-end"
             : "md:self-start md:col-start-1 md:row-start-3"
-        } lg:hidden row-start-2 col-start-2 font-normal text-sm lg:text-base leading-[130%] text-text-primary self-center`}
+        } lg:hidden row-start-1 row-span-3 col-start-2 font-normal text-sm lg:text-base leading-[130%] text-text-primary self-center`}
       >
         {shot_text}
       </div>
@@ -79,7 +79,7 @@ export const Card = ({ tariffData, className, id }: IProprs) => {
             is_best
               ? "md:left-[50px]"
               : "md:left-1/2 md:transform md:-translate-x-1/2"
-          } text-[13px] min-[375px]:text-base lg:text-[22px] leading-[130%] text-text-primary rounded-b-lg w-[42px] min-[375px]:w-12 sm:w-14 xl:w-[69px] h-[23px] min-[375px]:h-[27px] sm:h-[31px] xl:h-[39px] bg-bg-accent-secondary absolute top-0 right-[50px] lg:left-[60px] xl:left-[50px] flex justify-center items-center`}
+          } text-[13px] min-[375px]:text-base lg:text-[22px] leading-[130%] text-text-primary rounded-b-lg w-[42px] min-[375px]:w-12 sm:w-14 xl:w-[69px] h-[23px] min-[375px]:h-[27px] sm:h-[31px] xl:h-[39px] bg-bg-accent-secondary absolute top-0 right-[50px] lg:left-[60px] flex justify-center items-center`}
         >
           -{percentSale}%
         </div>

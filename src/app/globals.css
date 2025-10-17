@@ -22,7 +22,7 @@
 
   /* ===== БОРДЕР ===== */
   --border-radius-main: 60px;
-  --border-radius-card: 40px;
+  --border-radius-card: 20px;
   --color-border: #484d4e;
   --color-border-secondary: #484d4e;
 }
@@ -43,9 +43,9 @@
     --container-width: 1216px;
   }
 }
-@media (max-width: 767px) {
+@media (min-width: 767px) {
   :root {
-    --border-radius-card: 20px;
+    --border-radius-card: 34px;
   }
 }
 
