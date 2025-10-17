@@ -11,7 +11,7 @@ export const TarifsCardsContainer = async () => {
 
   const cardsCollocationsMd = (isBestTariffCard: boolean) => {
     const totalStyles =
-      "relative grid grid-cols-[110px_1fr] min-[375px]:grid-cols-[131px_1fr] sm:grid-cols-[200px_1fr] lg:grid-rows-3 grid-rows-[40%_1fr_1fr] gap-x-7.5 bg-bg-secondary border-2 rounded-card p-[20px_30px w-full h-[118px] min-[375px]:h-[131px] md:w-full p-[25px_20px_15px_20px]";
+      "relative grid grid-cols-[110px_1fr] min-[375px]:grid-cols-[150px_1fr] sm:grid-cols-[200px_1fr] lg:grid-rows-3 grid-rows-[40%_1fr_1fr] gap-x-7.5 bg-bg-secondary border-2 rounded-card p-[20px_30px w-full h-[118px] min-[375px]:h-[131px] md:w-full p-[25px_20px_15px_20px]";
     if (isBestTariffCard) {
       return `${totalStyles} md:col-span-3 md:p-[30px_30px_20px_10px] lg:h-[152px]  lg:p-[30px_64px_20px_64px] lg:gap-3 lg:gap-x-9 xl:h-[190px] xl:w-[748px] xl:p-[30px_80px_26px_122px] xl:gap-4 xl:gap-x-10 lg:grid-cols-[220px_1fr] md:h-[140px] md:gap-x-4`;
     } else {

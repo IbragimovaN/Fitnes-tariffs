@@ -20,7 +20,7 @@ export const PurchaseSection = () => {
     console.log("send...");
   };
   return (
-    <section className="md:col-span-3 md:justify-self-center lg:justify-self-start lg:col-span-2 md:flex md:flex-col md:items-center lg:block">
+    <section className="sm:col-span-3 sm:justify-self-center lg:justify-self-start lg:col-span-2 sm:flex sm:flex-col sm:items-center lg:block">
       <ConfPolicy />
       <Button type="submit" onClick={handleClick}>
         Купить

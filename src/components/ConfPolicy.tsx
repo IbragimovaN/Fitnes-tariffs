@@ -26,7 +26,7 @@ export const ConfPolicy = () => {
   };
 
   return (
-    <div className="mb-4 mt-[30px] flex justify-between gap-2 md:w-[500px] lg:w-[600px]">
+    <div className="mb-4 mt-[30px] flex justify-between gap-2 sm:w-[500px] lg:w-[600px]">
       <InputCheckbox
         isChecked={isCheckedAgreement}
         setIsChecked={handleCheckboxChange}
