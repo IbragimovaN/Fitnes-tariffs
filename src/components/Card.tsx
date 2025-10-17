@@ -46,7 +46,7 @@ export const Card = ({ tariffData, className, id }: IProprs) => {
           is_best ? "md:row-start-2" : ""
         } row-start-2 justify-self-start md:justify-self-center inline-flex flex-col justify-between w-auto h-auto`}
       >
-        <span className="font-semibold text-2xl min-[375px]:text-3xl sm:text-4xl md:text-2xl lg:text-[36px] xl:text-[50px] leading-[100%] text-accent-primary">
+        <span className="font-semibold text-2xl min-[375px]:text-3xl sm:text-4xl md:text-2xl lg:text-[36px] xl:text-[45px] leading-[100%] text-accent-primary">
           {isActiveSales ? formatPrice(price) : formatPrice(full_price)}
         </span>
         {isActiveSales && (
