@@ -1,6 +1,7 @@
 import { TarifsCardsContainer } from "@/components/TarifsCardsContainer";
 import Image from "next/image";
 import manImage from "../assets/images/man.png";
+import { ExclamationMarkIcon } from "@/components/icons";
 
 export default function Home() {
   return (
@@ -11,7 +12,7 @@ export default function Home() {
         <span className="text-accent-primary"> тариф</span>
       </h2>
       <div className="md:grid md:grid-cols-3 mt-6">
-        <div className="w-full flex justify-center">
+        <div className="w-full flex justify-center row-span-3">
           <Image
             src={manImage}
             alt="Man"
@@ -20,6 +21,16 @@ export default function Home() {
           />
         </div>
         <TarifsCardsContainer />
+        <div className="rounded-[14px] min-[375px]:rounded-[20px] mt-[10px] min-[375px]:mt-3 md:mt-4 lg:mt-5 p-[14px_30px_14px_12px] min-[375px]:p-[14px_36px_14px_12px] w-full xl:h-[78px] bg-bg-secondary font-normal text-xs md:text-base leading-[130%] text-text-primary flex gap-2 items-start md:col-start-2 col-span-2">
+          <span className="w-[22.15px] h-6 flex justify-center items-center">
+            {" "}
+            <ExclamationMarkIcon currentColor="var(--color-accent-primary)" />
+          </span>
+          <span>
+            Следуя плану на 3 месяца и более, люди получают в 2 раза лучший
+            результат, чем за 1 месяц
+          </span>
+        </div>
       </div>
     </>
   );
