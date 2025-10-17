@@ -13,11 +13,11 @@ export default function Home() {
         <span className="text-accent-primary"> тариф</span>
       </h2>
       <div className="md:grid md:grid-cols-3 xl:grid-cols-[1fr_374px_374px] mt-6">
-        <div className="w-full flex justify-center self-center row-span-3">
+        <div className="w-full flex justify-center self-center md:justify-start row-span-3">
           <Image
             src={manImage}
             alt="Man"
-            className="w-[99.28] h-[200] min-[375px]:w-[124px] min-[375px]:h-[250px] sm:w-[148.8px] sm:h-[300px] xl:w-[380.73px] xl:h-[767px]"
+            className="w-[99.28] h-[200] min-[375px]:w-[124px] min-[375px]:h-[250px] sm:w-[148.8px] sm:h-[300px] lg:w-[365px] lg:h-[680px] xl:w-[380.73px] xl:h-[767px]"
             priority
           />
         </div>
