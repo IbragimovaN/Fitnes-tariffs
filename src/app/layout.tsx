@@ -30,7 +30,10 @@ export default function RootLayout({
       <body className="font-basic">
         <div className="bg-bg-primary sm:rounded-main min-h-screen">
           <Header />
-          <div>{children}</div>
+          <div className="px-4 py-5 lg:py-[50px] sm:px-0 border-2 border-amber-300 w-[var(--container-width)] m-auto">
+            {" "}
+            {children}
+          </div>
         </div>
       </body>
     </html>

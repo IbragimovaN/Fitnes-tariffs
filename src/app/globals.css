@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 :root {
+  /* ===== ШИРИНА КОНТЕЙНЕРА ===== */
+  --container-width: 100%;
   /* ===== ЦВЕТА ФОНА ===== */
   --color-bg-primary: #232829;
   --color-bg-secondary: #313637;
@@ -24,7 +26,23 @@
   --color-border: #484d4e;
   --color-border-secondary: #484d4e;
 }
+@media (min-width: 640px) {
+  :root {
+    --container-width: 80%;
+  }
+}
 
+@media (min-width: 1024px) {
+  :root {
+    --container-width: 90%;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --container-width: 1216px;
+  }
+}
 @media (max-width: 767px) {
   :root {
     --border-radius-card: 20px;
@@ -32,6 +50,9 @@
 }
 
 @theme inline {
+  /* Ширина контейнера */
+  --container-width: var(--container-width);
+
   /* Шрифты */
   --font-timer: var(--font-raleway);
   --font-basic: var(--font-montserrat);

@@ -36,7 +36,7 @@ export const Card = ({ tariffData, className, id }: IProprs) => {
     >
       <div
         className={`${
-          is_best ? "md:row-start-1" : ""
+          is_best ? "md:row-start-1" : " md:self-start lg:self-end"
         } font-medium text-base min-[375px]:text-lg sm:text-xl lg:text-2xl xl:text-[26px] leading-[120%] text-text-primary justify-self-start self-start md:justify-self-center`}
       >
         {period}
@@ -44,9 +44,9 @@ export const Card = ({ tariffData, className, id }: IProprs) => {
       <div
         className={`${
           is_best ? "md:row-start-2" : ""
-        } row-start-2 justify-self-start inline-flex flex-col justify-between w-auto items-baseline`}
+        } row-start-2 justify-self-start md:justify-self-center inline-flex flex-col justify-between w-auto h-auto`}
       >
-        <span className="font-semibold text-[30px] min-[375px]:text-[34px] sm:text-5xl xl:text-[50px] leading-[100%] text-accent-primary">
+        <span className="font-semibold text-2xl min-[375px]:text-3xl sm:text-4xl md:text-2xl lg:text-[36px] xl:text-[50px] leading-[100%] text-accent-primary">
           {isActiveSales ? formatPrice(price) : formatPrice(full_price)}
         </span>
         {isActiveSales && (
@@ -57,25 +57,35 @@ export const Card = ({ tariffData, className, id }: IProprs) => {
       </div>
       <div
         className={`${
-          is_best ? "md:row-start-2 md:col-start-2" : ""
-        } hidden md:block row-start-2 col-start-2 font-normal text-sm lg:text-base leading-[130%] text-text-primary self-center`}
+          is_best
+            ? "md:row-start-2 md:col-start-2 lg:self-center"
+            : "md:self-start"
+        } hidden lg:block row-start-3 col-start-1 font-normal text-sm lg:text-base leading-[130%] text-text-primary self-center md:mt-[10px]`}
       >
         {text}
       </div>
       <div
-        className={`md:hidden row-start-2 col-start-2 font-normal text-sm lg:text-base leading-[130%] text-text-primary self-center`}
+        className={`${
+          is_best
+            ? "md:row-start-2 md:col-start-2 lg:self-end"
+            : "md:self-start md:col-start-1 md:row-start-3"
+        } lg:hidden row-start-2 col-start-2 font-normal text-sm lg:text-base leading-[130%] text-text-primary self-center`}
       >
         {shot_text}
       </div>
       {isActiveSales && (
         <div
-          className={`${percentFont.className} text-[13px] min-[375px]:text-base lg:text-[22px] leading-[130%] text-text-primary rounded-b-lg w-[42px] min-[375px]:w-12 sm:w-14 lg:w-[69px] h-[23px] min-[375px]:h-[27px] sm:h-[31px] lg:h-[39px] bg-bg-accent-secondary absolute top-0 right-[50px] md:left-[50px] flex justify-center items-center`}
+          className={`${percentFont.className} ${
+            is_best
+              ? "md:left-[50px]"
+              : "md:left-1/2 md:transform md:-translate-x-1/2"
+          } text-[13px] min-[375px]:text-base lg:text-[22px] leading-[130%] text-text-primary rounded-b-lg w-[42px] min-[375px]:w-12 sm:w-14 xl:w-[69px] h-[23px] min-[375px]:h-[27px] sm:h-[31px] xl:h-[39px] bg-bg-accent-secondary absolute top-0 right-[50px] lg:left-[60px] xl:left-[50px] flex justify-center items-center`}
         >
           -{percentSale}%
         </div>
       )}
       {is_best && (
-        <div className="absolute w-7 h-[17px] top-1.5 right-3.5 md:top-2.5 md:right-5 font-medium text-[13px] min-[375px]:text-base lg:text-[22px] leading-[130%] tracking-[0.03em] text-accent-primary uppercase">
+        <div className="absolute w-7 h-[17px] min-[375px]:h-[21px] min-[375px]:w-[34px] sm:w-8 lg:w-[46px] top-1.5 right-3.5 md:top-2.5 md:right-5 font-medium text-[13px] min-[375px]:text-base lg:text-[22px] leading-[130%] tracking-[0.03em] text-accent-primary uppercase">
           Хит!
         </div>
       )}
